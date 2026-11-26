@@ -1,0 +1,37 @@
+{
+    "model_name": "Random Forest",
+    "model_version": "1.0.0",
+    "created_at_utc": "2026-11-26T13:19:45.625430+00:00",
+    "dataset": "bank-full.csv",
+    "dataset_sha256": "d1513ec63b385506f7cfce9f2c5caa9fe99e7ba4e8c3fa264b3aaf0f849ed32d",
+    "features": [
+        "age",
+        "balance",
+        "job",
+        "marital",
+        "education",
+        "default",
+        "housing",
+        "loan"
+    ],
+    "target": "y",
+    "training_rows": 36168,
+    "testing_rows": 9043,
+    "calling_capacity": 0.2,
+    "decision_threshold": 0.5,
+    "selected_cv_average_precision": 0.28157798112138355,
+    "test_metrics": {
+        "average_precision": 0.2738895958423701,
+        "accuracy": 0.765232776733385,
+        "precision": 0.25358630263766774,
+        "recall": 0.5179584120982986,
+        "f1": 0.3404784094439267,
+        "precision_at_20": 0.27750138197899393,
+        "recall_at_20": 0.47448015122873344
+    },
+    "mlflow_run_id": "776e3b3f5dd64fb48a3a5985789037ab",
+    "git_commit": "not_initialized",
+    "scikit_learn_version": "1.7.2",
+    "pandas_version": "2.3.3",
+    "numpy_version": "2.2.6"
+}
