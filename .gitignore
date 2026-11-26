@@ -7,4 +7,4 @@ mlflow.db
 wandb/
 .ipynb_checkpoints/
 .pytest_cache/
-*.zip
+*.zipdata/raw/bank_data/bank.csv
