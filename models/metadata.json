@@ -1,7 +1,7 @@
 {
     "model_name": "Random Forest",
     "model_version": "1.0.0",
-    "created_at_utc": "2026-11-26T13:19:45.625430+00:00",
+    "created_at_utc": "2026-11-26T14:11:32.908671+00:00",
     "dataset": "bank-full.csv",
     "dataset_sha256": "d1513ec63b385506f7cfce9f2c5caa9fe99e7ba4e8c3fa264b3aaf0f849ed32d",
     "features": [
@@ -29,8 +29,8 @@
         "precision_at_20": 0.27750138197899393,
         "recall_at_20": 0.47448015122873344
     },
-    "mlflow_run_id": "776e3b3f5dd64fb48a3a5985789037ab",
-    "git_commit": "not_initialized",
+    "mlflow_run_id": "98c9945c8e034346abc93d6e4c39aa9f",
+    "git_commit": "f9636fd2944caad2506266e05ec526d5baf7740b",
     "scikit_learn_version": "1.7.2",
     "pandas_version": "2.3.3",
     "numpy_version": "2.2.6"
