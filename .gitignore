@@ -1,4 +1,4 @@
-.venv/
+﻿.venv/
 __pycache__/
 *.pyc
 mlruns/
@@ -7,4 +7,5 @@ mlflow.db
 wandb/
 .ipynb_checkpoints/
 .pytest_cache/
-*.zipdata/raw/bank_data/bank.csv
+*.zip
+data/raw/bank_data/bank.csv
